@@ -4,7 +4,7 @@
 
 
 <br>
-> Ajax Filtering of search results, by selecting the main categories from a left list, which contains unique values of all data.
+> Ajax Filtering of search results, by selecting the main categories from a left list, which contains unique values of all data in a specific table in DATABASE.
 
  
 
